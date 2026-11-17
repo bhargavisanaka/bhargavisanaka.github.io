@@ -76,6 +76,8 @@ groups:
         photo: "tzu-han-wen"
         position: "Research Fellow, Department of Aeronautical and Astronautical Engineering, University of Southampton"
         text: "Dr Wen is a Research Fellow and a current colleague in the Department of Aeronautical and Astronautical Engineering. I appreciate the supportive working environment we share at Southampton."
+        link: "https://scholar.google.com/citations?user=oSbklXwAAAAJ&hl=en"
+        link_label: "Google Scholar"
 
       - name: "Owen Zhang"
         initials: "OZ"
