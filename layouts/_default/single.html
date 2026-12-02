@@ -11,16 +11,18 @@
     <p><strong>Publication:</strong> {{ .Params.publication }}</p>
     <p><strong>Publication type:</strong> {{ .Params.publication_type }}</p>
 
-    {{ with .Params.doi }}
-      {{ if . }}
-        <p><strong>DOI:</strong> <a href="https://doi.org/{{ . }}" target="_blank">{{ . }}</a></p>
-      {{ end }}
+    {{ if not .Date.IsZero }}<p><strong>Year:</strong> {{ .Date.Year }}</p>{{ end }}
+
+    {{ with strings.TrimPrefix "https://doi.org/" (.Params.doi | default "") }}
+      <p><strong>DOI:</strong> <a href="https://doi.org/{{ . }}" target="_blank" rel="noopener">{{ . }}</a></p>
+    {{ end }}
+
+    {{ with .Params.pdf }}
+      <p><a class="pub-btn" href="{{ . | relURL }}" target="_blank" rel="noopener">PDF</a></p>
     {{ end }}
 
     {{ with .Params.paper_url }}
-      {{ if . }}
-        <p><a href="{{ . }}" target="_blank">Read the paper →</a></p>
-      {{ end }}
+      <p><a href="{{ . }}" target="_blank" rel="noopener">Read the paper →</a></p>
     {{ end }}
 
     {{ .Content }}

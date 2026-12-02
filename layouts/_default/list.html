@@ -21,13 +21,18 @@
         <h2>{{ if eq . "Journal Article" }}Journal Articles{{ else if eq . "Book Chapter" }}Book Chapters{{ else }}Conference Publications{{ end }}</h2>
 
         <div class="entry-list">
-          {{ range $publications.ByDate.Reverse }}
+          {{- /* Newest year first; within a year, lower `weight` first, then newest date. */ -}}
+          {{ range ($publications.GroupByDate "2006") }}
+          {{ range .Pages.ByWeight }}
             <article class="entry">
               <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-              <p>{{ .Params.publication }}</p>
+              <p class="entry-meta pub-venue">
+                {{ if not .Date.IsZero }}<span class="pub-year">{{ .Date.Year }}</span> · {{ end }}<em>{{ .Params.publication }}</em>
+              </p>
               <p>{{ delimit .Params.authors ", " }}</p>
-              <a href="{{ .RelPermalink }}">View publication →</a>
+              {{ partial "pub-links.html" . }}
             </article>
+          {{ end }}
           {{ end }}
         </div>
       </section>
