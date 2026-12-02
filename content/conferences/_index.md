@@ -74,7 +74,11 @@ Invited talk discussing research opportunities, academic pathways and career dev
 
 - **March 2023:** Defence Aerospace Systems, organised by Aeronautics Research and Development Board (AR&DB) and IIT Jammu, India.
 
+- **June 2021:** Six-Day Online Faculty Development Programme on Advanced Finite Element Analysis (23–28 June 2021), IIT Jammu, India.
+
 - **November 2019:** Innovative Construction Machineries, Materials and Methods, IIT Jammu, India.
+
+- **October 2019:** Academic Writing Workshop by Dr Ankit Garg (Shantou University, China), 25–26 October 2019, IIT Jammu, India.
 
 - **Short-term Training Course:** Road Safety, Asian Institute of Transport Development and IIT Jammu, India.
 
