@@ -1,5 +1,5 @@
 # Honours and achievements shown on the About page (shortcode: {{< achievements >}}).
-# Each group becomes one card. icon = medal, plane, trophy or star.
+# Each group becomes one card. icon = medal, plane, trophy, people or star.
 # Each item has a title, an optional detail line and an optional year.
 
 groups:
@@ -28,3 +28,13 @@ groups:
     items:
       - title: "Best Outgoing B.Tech Student Award"
         year: "2015"
+
+  - title: "Leadership and Service"
+    icon: "people"
+    items:
+      - title: "Alumni Member, Industry Academia Alumni Advisory Board (IAAAB)"
+        detail: "Department of Civil Engineering, MITS"
+        year: "2026 – 2027"
+      - title: "Executive Committee Member"
+        detail: "Navodaya Alumni Association Nellore (NAAN)"
+        year: "2017 – 2019"
