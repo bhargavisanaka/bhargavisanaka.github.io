@@ -1,7 +1,6 @@
 # Content for the Experience page.
 # timeline   = appointments shown as a timeline, newest first
 # projects   = research project cards
-# activities = research and technical activities list
 # reviewing  = journals you review for
 
 timeline:
@@ -72,12 +71,6 @@ projects:
       - label: "Role"
         value: "Proposal preparation and definition of objectives"
     text: "The project addresses precast concrete pavement panels for harsh northern climates and rain-prone north-eastern regions. I contributed to preparing the proposal and defining its objectives together with my supervisor; following sanction, the project is being carried out by another research team."
-
-activities:
-  - "Large-scale nonlinear finite element simulations."
-  - "Parametric and surrogate modelling."
-  - "Experimental testing and validation of engineered materials."
-  - "Development and implementation of experimental testing facilities."
 
 reviewing:
   - journal: "Artificial Intelligence Review"

@@ -1572,3 +1572,40 @@ body {
   font-size: 14px;
   margin-left: 4px;
 }
+
+/* =====================================
+   Homepage contact call to action
+===================================== */
+
+.home-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 32px;
+}
+
+.home-cta p {
+  flex: 1 1 420px;
+  margin: 0;
+  font-size: 18px;
+  color: var(--primary);
+  text-align: left;
+}
+
+/* Slideshow dots sit below the image instead of on top of it */
+.slideshow-dots {
+  position: static;
+  justify-content: center;
+  padding: 10px 0;
+  border-radius: 0;
+  background: #ffffff;
+}
+
+.slideshow-dot {
+  background: var(--border);
+}
+
+.slideshow-dot.is-active {
+  background: var(--primary);
+}

@@ -9,8 +9,6 @@ groups:
       - title: "Ministry of Education (MoE) Research Fellowship"
         detail: "Government of India doctoral fellowship"
         year: "2019 – 2024"
-      - title: "Academic scholarships and financial support"
-        detail: "During higher education"
 
   - title: "International Research Travel Grants"
     icon: "plane"
@@ -27,10 +25,3 @@ groups:
     items:
       - title: "Best Outgoing B.Tech Student Award"
         year: "2015"
-
-  - title: "Research and Academic Recognition"
-    icon: "star"
-    items:
-      - title: "Publications in international peer-reviewed journals and academic book chapters"
-      - title: "Research contributions in architected materials, computational mechanics and structural engineering"
-      - title: "Presentations at international research conferences"
