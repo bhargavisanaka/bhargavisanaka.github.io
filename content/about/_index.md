@@ -1,5 +1,7 @@
 ---
 title: "About Me"
+aliases:
+  - /awards/
 description: "Profile of Dr. Bhargav Reddy Isanaka, Research Fellow at the University of Southampton, working across computational mechanics, architected materials and structural behaviour."
 ---
 
@@ -53,6 +55,12 @@ I am particularly interested in how engineered geometry and material architectur
 - **Research Fellow** — Department of Aeronautical and Astronautical Engineering, University of Southampton, UK.
 - **PhD in Civil Engineering** — Indian Institute of Technology (IIT) Jammu, India.
 - **M.Tech in Structural Engineering** — Jawaharlal Nehru Technological University Anantapur (JNTUA), India.
+
+## Honours and Achievements
+
+Recognition received throughout my academic and research career.
+
+{{< achievements >}}
 
 ## Research Outlook
 

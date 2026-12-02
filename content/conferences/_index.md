@@ -3,8 +3,6 @@ title = "Conferences & Workshops"
 description = "International and national conferences, research presentations, workshops, technical training and invited academic lectures."
 +++
 
-# Conferences, Workshops and Academic Engagement
-
 My academic journey includes participation in national and international conferences, research presentations, specialised technical workshops and invited guest lectures. These activities have provided opportunities to exchange research ideas, interact with the scientific community and share knowledge in civil engineering, computational mechanics and artificial intelligence.
 
 ## 1. International Conference Presentations
