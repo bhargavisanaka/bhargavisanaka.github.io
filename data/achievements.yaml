@@ -1,0 +1,36 @@
+# Honours and achievements shown on the About page (shortcode: {{< achievements >}}).
+# Each group becomes one card. icon = medal, plane, trophy or star.
+# Each item has a title, an optional detail line and an optional year.
+
+groups:
+  - title: "Fellowships and Scholarships"
+    icon: "medal"
+    items:
+      - title: "Ministry of Education (MoE) Research Fellowship"
+        detail: "Government of India doctoral fellowship"
+        year: "2019 – 2024"
+      - title: "Academic scholarships and financial support"
+        detail: "During higher education"
+
+  - title: "International Research Travel Grants"
+    icon: "plane"
+    items:
+      - title: "DST-SERB International Travel Grant"
+        detail: "ASCE EMI/PMC Conference, Chicago, USA"
+        year: "2024"
+      - title: "CSIR Travel Support"
+        detail: "ASCE EMI International Conference, Palermo, Italy"
+        year: "2023"
+
+  - title: "Academic Awards"
+    icon: "trophy"
+    items:
+      - title: "Best Outgoing B.Tech Student Award"
+        year: "2015"
+
+  - title: "Research and Academic Recognition"
+    icon: "star"
+    items:
+      - title: "Publications in international peer-reviewed journals and academic book chapters"
+      - title: "Research contributions in architected materials, computational mechanics and structural engineering"
+      - title: "Presentations at international research conferences"
