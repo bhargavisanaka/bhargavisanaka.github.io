@@ -1,5 +1,6 @@
 ---
 title: "Contact"
+hide_intro: true
 description: "Contact details for Dr. Bhargav Reddy Isanaka, Research Fellow at the University of Southampton."
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Gallery"
+draft: true
 description: "Research photographs, laboratory activities, conferences and academic events."
 ---
 

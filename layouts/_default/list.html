@@ -2,7 +2,7 @@
 <section class="page-container">
   <header class="page-header">
     <h1 class="page-title">{{ .Title }}</h1>
-    {{ with .Description }}
+    {{ with and (not .Params.hide_intro) .Description }}
       <p class="page-intro">{{ . }}</p>
     {{ end }}
   </header>

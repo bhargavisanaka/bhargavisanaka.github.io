@@ -5,56 +5,38 @@ description: "Research of Dr. Bhargav Reddy Isanaka in architected materials, co
 
 # Research
 
-Research at the intersection of **solid mechanics, advanced materials and computational engineering**, with an emphasis on understanding and enhancing the mechanical performance of engineered structures. The central research direction explores how **geometry, material architecture and loading conditions** govern structural behaviour, and how computational modelling, machine learning and experimental investigations can be integrated to develop improved engineering solutions.
+My research explores how **geometry, material architecture and loading conditions** govern structural behaviour, combining computational modelling, machine learning and experiments to design lighter and stronger engineered structures.
 
 {{< side-figure src="/images/research/slide-4.png" caption="Different types of 2D lattices" side="right" >}}
 ## Architected Materials and Mechanical Metamaterials
 
-**Mechanical metamaterials** offer opportunities to achieve mechanical properties and functional responses that are not readily available in conventional materials. Their behaviour is governed predominantly by **internal architecture and geometry**, enabling stiffness, strength, deformation and energy absorption to be tailored through structural design.
-
-Research in this area focuses on **periodic and non-periodic lattice architectures**, including conventional *honeycombs* and *Voronoi-based cellular structures*. Particular attention is given to **curvature-driven geometric modifications**, reinforcement strategies and the influence of architectural parameters on deformation mechanisms and failure behaviour. These investigations aim to establish new design approaches for **lightweight structures with enhanced mechanical performance and controlled energy absorption**, with potential applications in aerospace, automotive and defence engineering.
+The behaviour of **mechanical metamaterials** is governed by their internal architecture, so stiffness, strength and energy absorption can be tailored through geometry. My work studies **periodic and non-periodic lattices**, including *honeycombs* and *Voronoi-based cellular structures*, with a focus on **curvature-driven geometric modifications**, reinforcement strategies and their effect on deformation and failure. The aim is **lightweight structures with enhanced performance and controlled energy absorption** for aerospace, automotive and defence applications.
 {{< /side-figure >}}
 
 {{< side-figure src="/images/research/slide-2.png" caption="Stress concentration due to curvilinear stiffeners" side="left" >}}
 ## Computational Mechanics and Structural Modelling
 
-**Computational mechanics** provides a framework for understanding complex structural behaviour and evaluating design concepts beyond the limitations of conventional analytical approaches. **Finite element modelling and numerical simulation** form important components of this research, covering both material-level and structural-scale investigations.
-
-Research activities include **nonlinear finite element analysis**, computational solid mechanics, stress distribution, deformation and failure prediction, and static and dynamic structural analysis. Additional investigations involve **parametric modelling, periodic boundary conditions and band-structure analysis** for understanding the mechanical and dynamic characteristics of architected materials. The integration of numerical modelling with mechanics-based interpretation supports the development and assessment of advanced structural configurations.
+**Finite element modelling** underpins this work at both material and structural scales. It includes **nonlinear finite element analysis**, stress, deformation and failure prediction, static and dynamic structural analysis, and **parametric modelling, periodic boundary conditions and band-structure analysis** of architected materials.
 {{< /side-figure >}}
 
 {{< side-figure src="/images/research/slide-7.png" caption="Effect of curvature on lattice geometry" side="right" >}}
 ## Machine Learning for Engineering Design
 
-The increasing complexity of architected materials creates substantial computational demands, particularly when exploring large geometric design spaces and nonlinear mechanical responses. **Machine learning** offers an opportunity to complement physics-based simulations through efficient prediction, design exploration and identification of critical structural features.
-
-Research in this area has explored **Gaussian Process Regression (GPR)** and **Decision Tree-based surrogate models** for predicting mechanical properties and complete stress–strain responses of lattice structures. Machine-learning-assisted identification of **critical failure regions** has also been investigated to guide selective reinforcement and improve structural performance. **Explainable artificial intelligence**, including *SHAP analysis*, provides further insight into the influence of geometric and material parameters, supporting physically interpretable and design-oriented predictions.
+Exploring large lattice design spaces is computationally demanding, and **machine learning** complements physics-based simulation. I have used **Gaussian Process Regression** and **Decision Tree surrogate models** to predict mechanical properties and full stress–strain responses, identified **critical failure regions** to guide selective reinforcement, and applied **explainable AI** (*SHAP analysis*) for physically interpretable design insight.
 {{< /side-figure >}}
 
 {{< side-figure src="/images/research/slide-1.jpg" caption="Mode shapes of thin plates with stiffeners" side="left" >}}
 ## Structural Dynamics and Multifunctional Metamaterials
 
-The dynamic behaviour of architected materials represents an important direction in the development of next-generation **lightweight and multifunctional structures**. Beyond their response under static loading, lattice architectures offer opportunities to manipulate **vibration characteristics, dynamic stiffness and wave propagation** through appropriate geometric and material design.
-
-Current research at the **University of Southampton** focuses on the dynamics of lattice-based mechanical metamaterials, encompassing **multifunctional material design, dynamic and wave propagation analysis, and experimental characterisation of smart structures and lattices**. The integration of computational investigations with experimental approaches provides a pathway towards understanding and tailoring the dynamic response of engineered architectures.
+Lattice architectures can be designed to control **vibration, dynamic stiffness and wave propagation**. My current research at the **University of Southampton** focuses on the dynamics of lattice-based mechanical metamaterials, covering **multifunctional design, wave propagation analysis and experimental characterisation of smart structures and lattices**.
 {{< /side-figure >}}
 
 ## Sustainable Construction and Cementitious Materials
 
-An earlier research direction focused on **sustainable construction materials** and the mechanical performance of **high-performance concrete**. Investigations examined the combined use of mineral admixtures, including *fly ash, silica fume, metakaolin and ground granulated blast-furnace slag (GGBS)*, as partial replacements for cement.
-
-The work addressed the influence of different admixture combinations on **compressive strength, tensile strength and durability**, contributing to research on resource-efficient and environmentally conscious concrete technology. Further interests include alternative construction materials, concrete pavement systems and the performance of sustainable infrastructure materials.
-
-{{< side-figure video="/videos/00.mp4" caption="Voronoi lattice generation with regularity 0 (highly irregular)" side="right" >}}
-## Research Methodologies
-
-The research integrates **mechanics-based analysis, computational modelling, machine learning and experimental investigation**. Key methodological approaches include **nonlinear finite element analysis, computational solid mechanics, structural and vibration analysis, parametric modelling, periodic boundary conditions, surrogate modelling, data-driven prediction and explainable artificial intelligence**.
-
-Experimental investigations encompass **mechanical characterisation, tribological testing, microscopic examination and material testing**, alongside the validation of computational findings where appropriate. This combination of numerical and experimental approaches supports a broader understanding of material and structural behaviour.
-{{< /side-figure >}}
+Earlier research examined **high-performance concrete** made with combinations of mineral admixtures (*fly ash, silica fume, metakaolin and GGBS*) as partial cement replacements, and their effect on **compressive strength, tensile strength and durability**.
 
 {{< side-figure src="/images/research/slide-3.png" caption="Broad applications of lattice structures" side="left" >}}
 ## Research Outlook
 
-The overarching research direction is towards the development of **lightweight, high-performance and multifunctional engineering systems** through the integration of advanced material architectures, computational mechanics and data-driven design. Particular opportunities lie in connecting fundamental mechanical behaviour with practical applications in **aerospace and mechanical engineering, structural dynamics, energy absorption and sustainable infrastructure**.
+Looking ahead, I aim to develop **lightweight, high-performance and multifunctional engineering systems** by connecting fundamental mechanical behaviour with applications in **aerospace and mechanical engineering, structural dynamics and energy absorption**.
 {{< /side-figure >}}
