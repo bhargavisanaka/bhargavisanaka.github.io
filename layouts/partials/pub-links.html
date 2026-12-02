@@ -1,0 +1,9 @@
+{{- /* DOI / PDF / full-text buttons for a publication page. */ -}}
+{{- $doi := strings.TrimPrefix "https://doi.org/" (.Params.doi | default "") -}}
+{{- $pdf := .Params.pdf | default "" -}}
+<div class="pub-links">
+  {{ with $doi }}<a class="pub-btn" href="https://doi.org/{{ . }}" target="_blank" rel="noopener">DOI</a>{{ end }}
+  {{ with $pdf }}<a class="pub-btn" href="{{ . | relURL }}" target="_blank" rel="noopener">PDF</a>{{ end }}
+  {{ if and (not $pdf) .Params.paper_url }}<a class="pub-btn" href="{{ .Params.paper_url }}" target="_blank" rel="noopener">Full text</a>{{ end }}
+  <a class="pub-more" href="{{ .RelPermalink }}">Details →</a>
+</div>
