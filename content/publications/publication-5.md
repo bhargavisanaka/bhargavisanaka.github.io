@@ -1,6 +1,6 @@
 +++
 title = "Future Trends and Technologies in Additive and Subtractive Manufacturing"
-year = "2021"
+date = "2021-08-07"
 authors = ["V. Kumar", "B. R. Isanaka", "S. Gupta", "V. Kushvaha"]
 publication = "Additive and Subtractive Manufacturing of Composites, pp. 227–247"
 publication_type = "Book Chapter"

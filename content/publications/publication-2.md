@@ -1,6 +1,6 @@
 +++
 title = "On exploiting machine learning for failure pattern driven strength enhancement of honeycomb lattices"
-year = "2022"
+date = "2022-10-15"
 authors = ["B. R. Isanaka", "T. Mukhopadhyay", "R. K. Varma", "V. Kushvaha"]
 publication = "Acta Materialia, 239, 118226"
 publication_type = "Journal Article"
