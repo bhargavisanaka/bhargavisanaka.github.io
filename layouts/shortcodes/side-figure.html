@@ -2,7 +2,9 @@
      Image: {{< side-figure src="/images/research/slide-4.png" caption="..." side="right" >}}
      Video: {{< side-figure video="/videos/00.mp4" caption="..." side="left" >}}
      Markdown text goes between the opening and closing tags.
-     side = "right" (default) or "left" */}}
+     side = "right" (default) or "left"
+     photos = optional space-separated keys from data/photos.yaml, shown as
+              small click-to-enlarge thumbnails under the text */}}
 
 {{ $caption := .Get "caption" }}
 {{ $side := .Get "side" | default "right" }}
@@ -13,6 +15,7 @@
 <div class="side-figure-block{{ if eq $side "left" }} side-figure-block--left{{ end }}">
   <div class="side-figure-text">
     {{ .Inner | .Page.RenderString (dict "display" "block") }}
+    {{ with .Get "photos" }}{{ partial "photo-strip.html" (split . " ") }}{{ end }}
   </div>
 
   <figure class="side-figure">

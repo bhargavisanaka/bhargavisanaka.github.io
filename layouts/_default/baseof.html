@@ -56,7 +56,6 @@
       (dict "url" "/experience/" "name" "Experience")
       (dict "url" "/conferences/" "name" "Conferences")
       (dict "url" "/research-group/" "name" "Academic Network")
-      (dict "url" "/gallery/" "name" "Gallery")
       (dict "url" "/contact/" "name" "Contact")
     }}
 
@@ -95,6 +94,10 @@
     © {{ now.Year }} Dr. Bhargav Reddy Isanaka
   </p>
 </footer>
+
+{{ if or (.HasShortcode "photos") (.HasShortcode "side-figure") (eq .Section "experience") }}
+  {{ partial "lightbox.html" . }}
+{{ end }}
 
 </body>
 </html>

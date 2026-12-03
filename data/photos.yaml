@@ -1,0 +1,57 @@
+# Photos shown as small click-to-enlarge thumbnails beside related entries.
+# Each key needs two files in static/images/gallery/:
+#   <key>.jpg        full photo (longest side up to 1600 px)
+#   <key>-thumb.jpg  4:3 thumbnail, 320 x 240 px
+# Place photos on a page with:  {{< photos "key-1" "key-2" >}}
+# On the Experience page, list keys under an entry's "photos:" in data/experience.yaml.
+# "title" is the caption shown when enlarged; "meta" (place and date) is optional.
+
+emi-2023-palermo:
+  title: "EMI International Conference 2023"
+  meta: "University of Palermo, Italy · August 2023"
+eccomas-2024-lisbon-banner:
+  title: "9th ECCOMAS Congress 2024"
+  meta: "Lisbon, Portugal · June 2024"
+eccomas-2024-lisbon-group:
+  title: "With fellow delegates at ECCOMAS 2024"
+  meta: "Lisbon, Portugal · June 2024"
+emi-2024-chicago-banner:
+  title: "EMI/PMC 2024 Conference, ASCE"
+  meta: "Chicago, USA · 2024"
+emi-2024-chicago-1:
+  title: "Discussions with fellow researchers"
+  meta: "EMI/PMC 2024, Chicago, USA"
+emi-2024-chicago-2:
+  title: "With a fellow delegate"
+  meta: "EMI/PMC 2024, Chicago, USA"
+implast-2025-roorkee-banner:
+  title: "IMPLAST 2025, 14th International Symposium on Plasticity and Impact Mechanics"
+  meta: "IIT Roorkee · October 2025"
+implast-2025-roorkee-campus:
+  title: "IIT Roorkee main building"
+  meta: "IMPLAST 2025 · October 2025"
+porous-media-iit-jammu:
+  title: "Poster on reinforced Voronoi porous architectures"
+  meta: "Advances in Coupled Processes in Porous Media, IIT Jammu"
+feast-2018-chennai:
+  title: "Third National Finite Element Developers' / Users' Meet"
+  meta: "VSSC and ISRO, Chennai · December 2018"
+phd-defence-talk:
+  title: "Presenting the PhD thesis"
+  meta: "IIT Jammu · March 2026"
+phd-defence-title:
+  title: "Lightweight Honeycomb Lattices for Enhanced Energy Absorption"
+  meta: "PhD defence, IIT Jammu · March 2026"
+phd-defence-group:
+  title: "With colleagues after the PhD defence"
+  meta: "IIT Jammu · March 2026"
+lab-utm-setup:
+  title: "Compression testing of a lattice specimen"
+  meta: "Universal testing machine and data acquisition"
+lab-lattice-grips:
+  title: "Perforated lattice specimen under load"
+lab-honeycomb-closeup:
+  title: "Honeycomb lattice specimen in the test fixture"
+southampton-desk:
+  title: "Starting at the University of Southampton"
+  meta: "With a 3D-printed honeycomb lattice · October 2026"

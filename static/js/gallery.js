@@ -1,8 +1,10 @@
-// Gallery lightbox: opens a photo in full, with previous/next, keyboard and swipe.
+// Photo viewer: opens a small thumbnail in full, with previous/next (within the
+// same row of photos), keyboard and swipe.
 (function () {
   var dialog = document.querySelector(".lightbox");
-  var links = Array.prototype.slice.call(document.querySelectorAll(".gallery-link"));
-  if (!dialog || !links.length || typeof dialog.showModal !== "function") return;
+  var all = Array.prototype.slice.call(document.querySelectorAll(".photo-thumb"));
+  var links = [];
+  if (!dialog || !all.length || typeof dialog.showModal !== "function") return;
 
   var img = dialog.querySelector(".lightbox-img");
   var title = dialog.querySelector(".lightbox-title");
@@ -17,13 +19,18 @@
     img.alt = link.querySelector("img").alt;
     title.textContent = link.dataset.title || "";
     meta.textContent = link.dataset.meta || "";
-    count.textContent = (index + 1) + " / " + links.length;
+    count.textContent = links.length > 1 ? (index + 1) + " / " + links.length : "";
   }
 
-  links.forEach(function (link, i) {
+  var prev = dialog.querySelector(".lightbox-prev");
+  var next = dialog.querySelector(".lightbox-next");
+
+  all.forEach(function (link) {
     link.addEventListener("click", function (e) {
       e.preventDefault();
-      show(i);
+      links = Array.prototype.slice.call(link.parentNode.querySelectorAll(".photo-thumb"));
+      prev.hidden = next.hidden = links.length < 2;
+      show(links.indexOf(link));
       dialog.showModal();
       document.body.classList.add("lightbox-open");
     });
@@ -35,8 +42,8 @@
   });
 
   dialog.querySelector(".lightbox-close").addEventListener("click", function () { dialog.close(); });
-  dialog.querySelector(".lightbox-prev").addEventListener("click", function () { show(index - 1); });
-  dialog.querySelector(".lightbox-next").addEventListener("click", function () { show(index + 1); });
+  prev.addEventListener("click", function () { show(index - 1); });
+  next.addEventListener("click", function () { show(index + 1); });
 
   // Click on the dark backdrop closes the viewer
   dialog.addEventListener("click", function (e) {

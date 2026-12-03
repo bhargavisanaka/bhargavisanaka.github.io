@@ -1,9 +1,8 @@
 +++
 title = "Conferences & Workshops"
+aliases = ["/gallery/"]
 description = "International and national conferences, research presentations, workshops, technical training and invited academic lectures."
 +++
-
-Photographs from several of these events are in the [Gallery](/gallery/).
 
 ## International Conference Presentations
 
@@ -14,6 +13,8 @@ B. R. Isanaka, T. Mukhopadhyay, R. K. Varma and V. Kushvaha
 
 9th European Congress on Computational Methods in Applied Sciences and Engineering (ECCOMAS Congress 2024), Lisbon, Portugal.
 
+{{< photos "eccomas-2024-lisbon-banner" "eccomas-2024-lisbon-group" >}}
+
 ### 2024 – EMI/PMC Conference, Chicago, USA
 **Design of Architected Materials for Failure Strength and Enhanced Energy Absorption**
 
@@ -21,12 +22,16 @@ B. R. Isanaka, T. Mukhopadhyay, R. K. Varma and V. Kushvaha
 
 Engineering Mechanics Institute and Probabilistic Mechanics & Reliability Conference (EMI/PMC 2024), ASCE, Chicago, Illinois, USA.
 
+{{< photos "emi-2024-chicago-banner" "emi-2024-chicago-1" "emi-2024-chicago-2" >}}
+
 ### 2023 – EMI International Conference, Palermo, Italy
 **Machine Learning Assisted Design of Honeycomb Lattices for Enhanced Energy Absorption and Failure Strength**
 
 B. R. Isanaka, T. Mukhopadhyay, R. K. Varma and V. Kushvaha
 
 ASCE Engineering Mechanics Institute International Conference (EMI IC 2023), University of Palermo, Palermo, Italy, August 2023.
+
+{{< photos "emi-2023-palermo" >}}
 
 ## Conferences in India
 
@@ -37,12 +42,16 @@ B. R. Isanaka, S. Meena and R. K. Varma
 
 14th International Symposium on Plasticity and Impact Mechanics (IMPLAST 2025), Indian Institute of Technology Roorkee, Roorkee, India.
 
+{{< photos "implast-2025-roorkee-banner" "implast-2025-roorkee-campus" >}}
+
 ### IIT Jammu – Advances in Coupled Processes in Porous Media
 **Reinforced Voronoi Porous Architectures: Coupled Geometric-Mechanical Enhancements Guided by ML**
 
 B. R. Isanaka, T. Mukhopadhyay, R. K. Varma and V. Kushvaha
 
 Advances in Coupled Processes in Porous Media: Applications to Energy, Environment, and Health, IIT Jammu, Jammu and Kashmir, India.
+
+{{< photos "porous-media-iit-jammu" >}}
 
 ### 2022 – IIT Madras
 13th International Symposium on Plasticity and Impact Mechanics (IMPLAST 2022), organised by the Department of Aerospace Engineering, Indian Institute of Technology Madras, Tamil Nadu, India.
@@ -52,6 +61,8 @@ International Conference on Recent Trends and Innovations in Civil Engineering, 
 
 ### 2018 – ISRO, Chennai
 Third National Finite Element Developers' / Users' Meet, organised by Vikram Sarabhai Space Centre (VSSC) and Indian Space Research Organisation (ISRO), Chennai, India, December 2018.
+
+{{< photos "feast-2018-chennai" >}}
 
 ## Invited Talks and Guest Lectures
 

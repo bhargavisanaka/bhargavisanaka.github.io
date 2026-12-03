@@ -7,7 +7,7 @@ description: "Research of Dr. Bhargav Reddy Isanaka in architected materials, co
 
 My research explores how **geometry, material architecture and loading conditions** govern structural behaviour, combining computational modelling, machine learning and experiments to design lighter and stronger engineered structures.
 
-{{< side-figure src="/images/research/slide-4.png" caption="Different types of 2D lattices" side="right" >}}
+{{< side-figure src="/images/research/slide-4.png" caption="Different types of 2D lattices" side="right" photos="lab-utm-setup lab-lattice-grips lab-honeycomb-closeup" >}}
 ## Architected Materials and Mechanical Metamaterials
 
 The behaviour of **mechanical metamaterials** is governed by their internal architecture, so stiffness, strength and energy absorption can be tailored through geometry. My work studies **periodic and non-periodic lattices**, including *honeycombs* and *Voronoi-based cellular structures*, with a focus on **curvature-driven geometric modifications**, reinforcement strategies and their effect on deformation and failure. The aim is **lightweight structures with enhanced performance and controlled energy absorption** for aerospace, automotive and defence applications.
