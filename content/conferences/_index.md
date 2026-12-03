@@ -72,7 +72,7 @@ Invited talk discussing research opportunities, academic pathways and career dev
 
 - **June 2024:** Non-Destructive Testing of Concrete and Other Civil Engineering Laboratory Tests, Department of Civil Engineering, IIT Jammu, India.
 
-- **March 2023:** Defence Aerospace Systems, organised by Aeronautics Research and Development Board (AR&DB) and IIT Jammu, India.
+- **March 2023:** One-Day Seminar on Defence Aerospace Systems (17 March 2023), organised by the Aeronautics Research and Development Board (AR&DB) in association with IIT Jammu, India. Served as Event Host.
 
 - **June 2021:** Six-Day Online Faculty Development Programme on Advanced Finite Element Analysis (23–28 June 2021), IIT Jammu, India.
 
