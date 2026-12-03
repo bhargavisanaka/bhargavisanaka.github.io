@@ -3,6 +3,8 @@ title = "Conferences & Workshops"
 description = "International and national conferences, research presentations, workshops, technical training and invited academic lectures."
 +++
 
+Photographs from several of these events are in the [Gallery](/gallery/).
+
 ## International Conference Presentations
 
 ### 2024 – ECCOMAS Congress, Lisbon, Portugal
