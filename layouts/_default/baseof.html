@@ -95,7 +95,7 @@
   </p>
 </footer>
 
-{{ if or (.HasShortcode "photos") (.HasShortcode "side-figure") (eq .Section "experience") }}
+{{ if or (.HasShortcode "photos") (.HasShortcode "photo-entry") (.HasShortcode "side-figure") (eq .Section "experience") }}
   {{ partial "lightbox.html" . }}
 {{ end }}
 
