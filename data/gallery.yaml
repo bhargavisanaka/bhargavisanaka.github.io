@@ -1,0 +1,67 @@
+# Photo gallery, shown on /gallery/ in the order listed.
+# Each photo needs two files in static/images/gallery/:
+#   <file>.jpg        full photo (longest side up to 1600 px)
+#   <file>-thumb.jpg  4:3 crop used in the grid (800 x 600 px or smaller)
+# "title" is the caption; "meta" (place and date) is optional.
+
+groups:
+  - title: "International Conferences"
+    photos:
+      - file: "emi-2023-palermo"
+        title: "EMI International Conference 2023"
+        meta: "University of Palermo, Italy · August 2023"
+      - file: "eccomas-2024-lisbon-banner"
+        title: "9th ECCOMAS Congress 2024"
+        meta: "Lisbon, Portugal · June 2024"
+      - file: "eccomas-2024-lisbon-group"
+        title: "With fellow delegates at ECCOMAS 2024"
+        meta: "Lisbon, Portugal · June 2024"
+      - file: "emi-2024-chicago-banner"
+        title: "EMI/PMC 2024 Conference, ASCE"
+        meta: "Chicago, USA · 2024"
+      - file: "emi-2024-chicago-1"
+        title: "Discussions with fellow researchers"
+        meta: "EMI/PMC 2024, Chicago, USA"
+      - file: "emi-2024-chicago-2"
+        title: "With a fellow delegate"
+        meta: "EMI/PMC 2024, Chicago, USA"
+
+  - title: "Conferences and Workshops in India"
+    photos:
+      - file: "implast-2025-roorkee-banner"
+        title: "IMPLAST 2025, 14th International Symposium on Plasticity and Impact Mechanics"
+        meta: "IIT Roorkee · October 2025"
+      - file: "implast-2025-roorkee-campus"
+        title: "IIT Roorkee main building"
+        meta: "IMPLAST 2025 · October 2025"
+      - file: "porous-media-iit-jammu"
+        title: "Poster on reinforced Voronoi porous architectures"
+        meta: "Advances in Coupled Processes in Porous Media, IIT Jammu"
+      - file: "feast-2018-chennai"
+        title: "Third National Finite Element Developers' / Users' Meet"
+        meta: "VSSC and ISRO, Chennai · December 2018"
+
+  - title: "PhD Defence"
+    photos:
+      - file: "phd-defence-talk"
+        title: "Presenting the PhD thesis"
+        meta: "IIT Jammu · March 2026"
+      - file: "phd-defence-title"
+        title: "Lightweight Honeycomb Lattices for Enhanced Energy Absorption"
+        meta: "IIT Jammu · March 2026"
+      - file: "phd-defence-group"
+        title: "With colleagues after the defence"
+        meta: "IIT Jammu · March 2026"
+
+  - title: "Research and Laboratory"
+    photos:
+      - file: "lab-utm-setup"
+        title: "Compression testing of a lattice specimen"
+        meta: "Universal testing machine and data acquisition"
+      - file: "lab-lattice-grips"
+        title: "Perforated lattice specimen under load"
+      - file: "lab-honeycomb-closeup"
+        title: "Honeycomb lattice specimen in the test fixture"
+      - file: "southampton-desk"
+        title: "Starting at the University of Southampton"
+        meta: "With a 3D-printed honeycomb lattice · October 2026"

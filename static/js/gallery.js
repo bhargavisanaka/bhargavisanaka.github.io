@@ -1,0 +1,59 @@
+// Gallery lightbox: opens a photo in full, with previous/next, keyboard and swipe.
+(function () {
+  var dialog = document.querySelector(".lightbox");
+  var links = Array.prototype.slice.call(document.querySelectorAll(".gallery-link"));
+  if (!dialog || !links.length || typeof dialog.showModal !== "function") return;
+
+  var img = dialog.querySelector(".lightbox-img");
+  var title = dialog.querySelector(".lightbox-title");
+  var meta = dialog.querySelector(".lightbox-meta");
+  var count = dialog.querySelector(".lightbox-count");
+  var index = 0;
+
+  function show(i) {
+    index = (i + links.length) % links.length;
+    var link = links[index];
+    img.src = link.getAttribute("href");
+    img.alt = link.querySelector("img").alt;
+    title.textContent = link.dataset.title || "";
+    meta.textContent = link.dataset.meta || "";
+    count.textContent = (index + 1) + " / " + links.length;
+  }
+
+  links.forEach(function (link, i) {
+    link.addEventListener("click", function (e) {
+      e.preventDefault();
+      show(i);
+      dialog.showModal();
+      document.body.classList.add("lightbox-open");
+    });
+  });
+
+  dialog.addEventListener("close", function () {
+    document.body.classList.remove("lightbox-open");
+    links[index].focus();
+  });
+
+  dialog.querySelector(".lightbox-close").addEventListener("click", function () { dialog.close(); });
+  dialog.querySelector(".lightbox-prev").addEventListener("click", function () { show(index - 1); });
+  dialog.querySelector(".lightbox-next").addEventListener("click", function () { show(index + 1); });
+
+  // Click on the dark backdrop closes the viewer
+  dialog.addEventListener("click", function (e) {
+    if (e.target === dialog) dialog.close();
+  });
+
+  dialog.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft") show(index - 1);
+    if (e.key === "ArrowRight") show(index + 1);
+  });
+
+  var startX = null;
+  dialog.addEventListener("touchstart", function (e) { startX = e.touches[0].clientX; }, { passive: true });
+  dialog.addEventListener("touchend", function (e) {
+    if (startX === null) return;
+    var dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 50) show(dx < 0 ? index + 1 : index - 1);
+    startX = null;
+  });
+})();
