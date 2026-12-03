@@ -1,0 +1,15 @@
+{{- /* Small row of click-to-enlarge photo thumbnails.
+       Context: a slice of keys from data/photos.yaml. */ -}}
+{{- $keys := . -}}
+{{- if $keys }}
+<div class="photo-strip">
+  {{- range $keys }}
+    {{- $p := index site.Data.photos . }}
+    {{- if not $p }}{{ errorf "photo-strip: %q is not in data/photos.yaml" . }}{{ end }}
+    {{- $alt := $p.title }}{{ with $p.meta }}{{ $alt = printf "%s — %s" $alt . }}{{ end }}
+    <a class="photo-thumb" href="/images/gallery/{{ . }}.jpg" title="{{ $p.title }}" data-title="{{ $p.title }}" data-meta="{{ $p.meta }}">
+      <img src="/images/gallery/{{ . }}-thumb.jpg" alt="{{ $alt }}" width="320" height="240" loading="lazy" decoding="async">
+    </a>
+  {{- end }}
+</div>
+{{- end }}

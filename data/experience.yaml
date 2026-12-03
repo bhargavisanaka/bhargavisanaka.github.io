@@ -10,6 +10,7 @@ timeline:
         organisation: "Department of Aeronautical and Astronautical Engineering, University of Southampton, United Kingdom"
         period: "October 2026 – Present"
         text: "Research on the dynamics and multifunctional behaviour of lattice-based mechanical metamaterials."
+        photos: ["southampton-desk"]
 
       - role: "Early Postdoctoral Fellow"
         organisation: "Department of Civil Engineering, Indian Institute of Technology Jammu, India"
@@ -23,6 +24,7 @@ timeline:
           - "Doctoral research in lightweight honeycomb lattice structures and energy absorption."
           - "Teaching assistance in Mechanics of Solids, Structural Analysis, Finite Element Methods and related subjects."
           - "Research involving computational modelling, numerical simulations and experimental validation."
+        photos: ["phd-defence-talk", "phd-defence-title", "phd-defence-group"]
 
       - role: "Teaching Experience"
         organisation: "Sree Venkateswara College of Engineering, India"
