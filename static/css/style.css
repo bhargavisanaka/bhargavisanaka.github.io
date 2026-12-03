@@ -1652,6 +1652,42 @@ body {
   outline-offset: 2px;
 }
 
+/* Entry text with its photos in a small column on the right */
+.photo-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 32px;
+  align-items: start;
+}
+
+.photo-entry > .photo-strip {
+  width: 232px;
+  justify-content: flex-start;
+  margin: 4px 0 0;
+}
+
+.page-content .photo-entry > .photo-strip {
+  margin-top: 26px;
+}
+
+.page-content .photo-entry {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 700px) {
+  .photo-entry {
+    display: block;
+  }
+
+  .photo-entry > .photo-strip,
+  .page-content .photo-entry > .photo-strip {
+    width: auto;
+    max-width: none;
+    justify-content: flex-start;
+    margin: 12px 0 22px;
+  }
+}
+
 /* Lightbox */
 body.lightbox-open {
   overflow: hidden;

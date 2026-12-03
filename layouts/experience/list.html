@@ -21,7 +21,8 @@
         {{ range .entries }}
           <article class="timeline-item">
             <p class="timeline-period">{{ .period }}</p>
-            <div class="timeline-body">
+            <div class="timeline-body{{ if .photos }} photo-entry{{ end }}">
+              <div class="photo-entry-text">
               <h3>{{ .role }}</h3>
               <p class="timeline-org">{{ .organisation }}</p>
               {{ with .text }}
@@ -32,6 +33,7 @@
                   {{ range . }}<li>{{ . }}</li>{{ end }}
                 </ul>
               {{ end }}
+              </div>
               {{ with .photos }}{{ partial "photo-strip.html" . }}{{ end }}
             </div>
           </article>

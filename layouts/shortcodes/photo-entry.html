@@ -1,0 +1,13 @@
+{{- /* Entry text with small click-to-enlarge photos on its right
+       (stacked below the text on phones):
+       {{< photo-entry photos="key-1 key-2" >}}
+       ### Heading
+       Entry text...
+       {{< /photo-entry >}}
+       Keys come from data/photos.yaml. */ -}}
+<div class="photo-entry">
+  <div class="photo-entry-text">
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+  </div>
+  {{ partial "photo-strip.html" (split (.Get "photos") " ") }}
+</div>
