@@ -2,6 +2,7 @@ baseURL = "https://bhargavisanaka.com/"
 languageCode = "en-gb"
 title = "Dr. Bhargav Reddy Isanaka"
 enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
 
 [params]
   author = "Dr. Bhargav Reddy Isanaka"
